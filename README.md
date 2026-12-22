@@ -1,67 +1,76 @@
 # Hi, I'm Pranjal Suryavanshi 👋
 
-### Software Developer | Generative AI Enthusiast | DSA Problem Solver
+**B.Tech. Electronics and Communication Engineering Student** | **Generative AI & Full-Stack Developer**
 
-I enjoy building practical software projects and exploring how AI can solve real-world problems. My interests include backend development, Generative AI, Retrieval-Augmented Generation (RAG), and problem solving through Data Structures and Algorithms.
+I build AI-powered applications and full-stack web products, with a focus on Retrieval-Augmented Generation (RAG), intelligent document question answering, and scalable MERN applications.
 
-## 🚀 About Me
+## 🎓 Education
 
-- 🔭 Currently working on AI-powered and full-stack projects
-- 🌱 Learning backend development, LangChain, and AI agents
-- 💡 Interested in building useful and scalable applications
-- 🧠 Strong in DSA and algorithmic problem solving
-- 📚 Exploring LLMs, embeddings, vector databases, and intelligent systems
+- **B.Tech. Electronics and Communication Engineering**
+  Madan Mohan Malaviya University of Technology, Gorakhpur
+  *2023 - 2027 | CGPA: 7.73/10.0*
+- **Senior Secondary, CBSE** — 91.2% *(2022)*
+- **Secondary, UP Board (English Medium)** — 85.17% *(2020)*
 
-## 🛠️ Technologies
+## 🛠️ Technical Skills
 
-### Languages
+**Languages**
 
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-### AI / Data
+**AI & Data**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 🧠 Data Structures & Algorithms
-
-I am a dedicated DSA problem solver who enjoys tackling challenging algorithmic problems, improving my logical thinking, and writing efficient solutions for real-world coding scenarios.
-
-[View my LeetCode profile →](https://leetcode.com/u/Pranjal_0310/)
+- **AI/GenAI:** LangChain, Ollama, Groq API, RAG, vector embeddings
+- **Full Stack:** React, Node.js, Express.js, MongoDB, Tailwind CSS
+- **Cloud & Databases:** Cloudinary, MongoDB, ChromaDB
+- **Data Science:** Pandas, NumPy, Matplotlib, EDA
+- **Tools:** Git, GitHub, VS Code
 
 ## 📌 Featured Projects
 
-### 🤖 GEN_AI-RAG
+### 🤖 AI-Powered EdTech & Interactive Learning Platform
 
-A Generative AI + RAG project that loads PDF documents, creates embeddings using Google Gemini, performs similarity search, and answers questions using an agentic retrieval workflow.
+A full-stack EdTech platform for online learning that enables students and instructors to share and interact with educational content.
+
+- Built with the MERN stack: MongoDB, Express.js, React, and Node.js
+- Integrated LangChain and Python for a context-aware AI tutor
+- Added JWT authentication, Cloudinary file storage, and Nodemailer notifications
+
+[View repository](https://github.com/Pranjalsu1/Backend_Project) · [Frontend](https://github.com/Pranjalsu1/Frontend_Project)
+
+### 📄 AI-Powered RAG PDF Q&A Chatbot
+
+A retrieval-augmented generation application for context-aware question answering over uploaded PDF documents.
+
+- Built with Python, LangChain, OpenAI/Gemini APIs, ChromaDB, and Streamlit
+- Extracted documents with PyPDF and used recursive character chunking to preserve semantic context
+- Created an interactive dashboard for file uploads and real-time responses
 
 [View project →](https://github.com/Pranjalsu1/GEN_AI-RAG)
 
-### 🖥️ Backend Project
+### 🧩 Agentic RAG
 
-A backend-focused project for learning server-side application development and API patterns.
+An agentic retrieval workflow for processing document context and generating grounded responses.
 
-[View project →](https://github.com/Pranjalsu1/Backend_Project)
+[View project →](https://github.com/Pranjalsu1/Agentic_RAG_Project)
 
-### 🎨 Frontend Project
+## 🧠 Data Structures & Algorithms
 
-A frontend development project focused on building user interfaces and practical web experiences.
+Solved **250+ problems** on LeetCode across data structures and algorithms.
 
-[View project →](https://github.com/Pranjalsu1/Frontend_Project)
+[View my LeetCode profile →](https://leetcode.com/u/Pranjal_0310/)
 
-### 🧩 POTD
+## 🏆 Achievements
 
-A repository for daily problem-solving practice and coding challenge solutions.
-
-[View project →](https://github.com/Pranjalsu1/POTD)
+- Pursuing a **Data Science Minor Degree** *(2023 - ongoing)*
+- Completed coursework in DSA, Data Science, EDA, Pandas, NumPy, and Matplotlib
 
 ## 📊 GitHub Statistics
 
